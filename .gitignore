@@ -1,0 +1,14 @@
+data/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.tar.gz
+model/
+output/
+.DS_Store
+.env
+CLAUDE.me
+.aws/
+.vscode/
