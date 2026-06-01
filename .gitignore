@@ -9,6 +9,6 @@ model/
 output/
 .DS_Store
 .env
-CLAUDE.me
+CLAUDE.md
 .aws/
 .vscode/
